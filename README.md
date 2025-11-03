@@ -1,1 +1,1 @@
-# kubernets-beginner
+# kubernetes-beginner
